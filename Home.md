@@ -16,7 +16,7 @@ typedef struct
     //ect
 } Glfix_Context;
 ```
-Theses structs will be passed via pointer to methods and act as state and or hold data needed for that method to perform.<br>
+Theses structs will be passed via pointer to methods to act as state and or hold data needed for that method to perform.<br>
 ## Docs
 * Quick Start
 * Context
