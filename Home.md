@@ -1,29 +1,21 @@
---Glfix Run Down--
+Glfix is a Opengl wrapper library. It can be compiled as both a C and C++ lib. This Wiki contains the API for both C and C++. C API will have a C_ at the start. C++ will have a Cpp_. <br>
 <br>
-## Objects
-Objects in Glfix are conposed of structs. They have a data struct (Glfix_XXX) and a Create Info struct (Glfix_XXX_CreateInfo).
-```c
+### Create Info
+Like Vulkan, Create Info structs will need to be passed to the Create function of a object.
+```C
 typedef struct
 {
-    uint8_t OpenglMinorVersion, OpenglMinorVersion;
-    //ect
+  uint32_t OpenglMajorVer, OpenglMinorVer;
+  //ect
 } Glfix_Context_CreateInfo;
-
-typedef struct
-{
-    uint8_t OpenglMinorVersion, OpenglMinorVersion;
-    void* window;
-    //ect
-} Glfix_Context;
 ```
-Theses structs will be passed via pointer to methods to act as state and or hold data needed for that method to perform.<br>
-## Docs
-* Quick Start
-* Context
-* Vertex Array
-* Vertex Buffer
-* Index Buffer
-* Texture
-* Shader
-* Frame Buffer
+```C
+//C
+Glfix_Context_CreateInfo info;
+Glfix_Context* context = Glfix_Context_Create(&info);
 
+//C++
+Glfix::ContextCreateInfo info;
+Glfix::Context* context = Glfix::Context::Create(&info);
+std::unique_ptr<Glfix::Context> context = Glfix::Context::SCreate(&info); //smart pointer version
+```
