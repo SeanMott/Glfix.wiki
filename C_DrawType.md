@@ -2,7 +2,10 @@ Defines Draw Types to be used when making a draw call with a Index or Vertex buf
 
 ### Namespace: DrawType
 
-### Enum
+## Enums
+
+## Glfix_DrawType
+
 Stores the draw types
 ```C
 typedef enum
