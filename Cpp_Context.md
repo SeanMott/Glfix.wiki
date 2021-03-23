@@ -1,4 +1,4 @@
-Glfix_Context: The Context holds general state such as if the depth buffer is enabled. GLFW will need to be inited for Glfix to work, either you can set it up or have the Context create it for you. <br>
+Context: The Context holds general state such as if the depth buffer is enabled. GLFW will need to be inited for Glfix to work, either you can set it up or have the Context create it for you. <br>
 
 ## Namespace: Context
 
@@ -165,4 +165,16 @@ Params: int32_t || The Y position of the view port. 0 will leave it where ever i
 Params: int32_t || The width of the view port. <br>
 <br>
 Params: int32_t || The height of the view port. <br>
+<br>
+
+### GetWindow
+
+```C
+inline void* GetWindow() const { return window; }
+```
+Definition: Gets the internal window even if it's a nullptr. <br>
+<br>
+Return: void* || The window stored internally. <br>
+<br>
+Params: void <br>
 <br>
